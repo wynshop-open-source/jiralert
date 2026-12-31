@@ -1,6 +1,6 @@
 module github.com/prometheus-community/jiralert
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/andygrunwald/go-jira v1.16.0
@@ -9,7 +9,7 @@ require (
 	github.com/prometheus/client_golang v1.22.0
 	github.com/stretchr/testify v1.10.0
 	github.com/trivago/tgo v1.0.7
-	golang.org/x/text v0.25.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
